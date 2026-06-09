@@ -1,0 +1,8 @@
+# Folders
+.pytest_cache/
+.venv/
+__pycache__/
+
+# Files
+.env
+*.pyc
